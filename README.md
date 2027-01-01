@@ -17,6 +17,17 @@ Master’s student in Big Data Analytics, I focus on building AI/ML systems that
 </picture>
 
 <details open>
+<summary><b>2027</b> · 0 contributions</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-2027-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contributions-2027-light.svg">
+  <img alt="Contribution grid for 2027: 0 public contributions on 0 active days." src="assets/contributions-2027-dark.svg" width="100%">
+</picture>
+
+</details>
+
+<details>
 <summary><b>2026</b> · 272 contributions</summary>
 
 <picture>
@@ -34,17 +45,6 @@ Master’s student in Big Data Analytics, I focus on building AI/ML systems that
   <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-2025-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/contributions-2025-light.svg">
   <img alt="Contribution grid for 2025: 103 public contributions on 51 active days, busiest day 4 February with 6." src="assets/contributions-2025-dark.svg" width="100%">
-</picture>
-
-</details>
-
-<details>
-<summary><b>2024</b> · 1 contributions</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-2024-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/contributions-2024-light.svg">
-  <img alt="Contribution grid for 2024: 1 public contributions on 1 active days, busiest day 12 June with 1." src="assets/contributions-2024-dark.svg" width="100%">
 </picture>
 
 </details>
